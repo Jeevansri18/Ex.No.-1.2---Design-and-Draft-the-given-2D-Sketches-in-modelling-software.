@@ -10,32 +10,72 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. First we should open the fusion 360,then select new to create a new project. 
+2. We should select the view as front or top or which view we want. 
+3. Then click create sketch to start our project.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+ <img width="757" height="511" alt="image" src="https://github.com/user-attachments/assets/1a460834-ff66-4c87-972f-ffc2096f4af0" />
+
+4. Draw the centre circle with a diameter of 40 mm and an outer reference circle with a 
+diameter of 66 mm. 
+5. Draw a vertical reference line upward for 65 mm. At the top position, draw circles with 
+diameters 20 mm and 32 mm. 
+6. Draw the bottom reference line downward and create circles with diameters 10 mm and 20 mm.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
+
+<img width="761" height="538" alt="image" src="https://github.com/user-attachments/assets/4abb3201-b380-4677-ae24-e0b37ccc315d" />
+
  
- 5.	Use inspect feature to measure the dimensions of sketch.
+7. Connect the top circular portion with the centre outer circle using the required arc. Join the 
+bottom circular portion using a radius of 20 mm.
+8. Connect the top circular portion with the centre outer circle using the required arc. Join the 
+bottom circular portion using a radius of 20 mm. 
+9. Draw the side reference line at a distance of 47 mm and provide a downward distance of 
+26 mm. Create circles with radii 7 mm and 10 mm at the required positions. 
  
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
+ <img width="757" height="482" alt="image" src="https://github.com/user-attachments/assets/64e49f6e-2799-441c-b538-6e77bf77bcca" />
+
  
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
+10. Connect the side circular portions with the upper and lower curved portions using the 
+required arcs of radii 10 mm and 20 mm.
+11. By using trim options we can use the trim options to cut the lines and curves as we want 
+in our way.
+<img width="757" height="531" alt="image" src="https://github.com/user-attachments/assets/0f07a294-e616-45d3-82b9-43d2c5c87dfa" />
+
+
  
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
+ 12. By using tangent option we can easily tangent the circles so we could easily attach the 
+ lines and circles like 30mm circles.
+<img width="748" height="505" alt="image" src="https://github.com/user-attachments/assets/342ba2ee-36ed-4e09-853d-78bc0de58b18" />
+
+ 13. Select the Mirror tool and mirror the half profile using the centre line to obtain a 
+ symmetrical sketch. 
+ 14. Use the Trim tool to remove the unwanted portions of overlapping circles, arcs and lines.
+
  
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
+ <img width="761" height="493" alt="image" src="https://github.com/user-attachments/assets/a8f2dc96-9c7a-4c71-a063-e296db7bbd2b" />
+ 
+  15. Draw a small circle of radius 6 mm at the centre and use the Circular Pattern tool to 
+ create six equally spaced circles.
+
+ <img width="762" height="472" alt="image" src="https://github.com/user-attachments/assets/8faa12a2-8574-43cd-9ccf-01bb1ac32d09" />
+
+16.Finally by using the finish sketch option so we can conclude our project
+
+<img width="602" height="272" alt="image" src="https://github.com/user-attachments/assets/8dbb9bcd-5b27-4452-9f58-ff4ed237b944" />
+
+
  
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ <img width="758" height="563" alt="image" src="https://github.com/user-attachments/assets/ac6ce088-7bb2-4a70-819c-4639df7248f7" />
+
+
 
  ## OUTPUT
+ <img width="731" height="462" alt="image" src="https://github.com/user-attachments/assets/a1623ed4-9885-4c0e-9d30-a0a6f4caa024" />
+
+ 
  
  
  ## RESULT
