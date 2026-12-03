@@ -36,10 +36,11 @@ diameters 20 mm and 32 mm.
 10. By using trim options we can use the trim options to cut the lines and curves as we want 
 in our way.
 <img width="750" height="490" alt="image" src="https://github.com/user-attachments/assets/0329ea02-2f92-46b9-94a9-015eb7d547db" />
- 11. Select the Mirror tool and mirror the half profile using the centre line to obtain a 
+ 
+11. Select the Mirror tool and mirror the half profile using the centre line to obtain a 
  symmetrical sketch. 
- 12. Use the Trim tool to remove the unwanted portions of overlapping circles, arcs and lines. 
- 13. Draw a small circle of radius 6 mm at the centre and use the Circular Pattern tool to 
+12. Use the Trim tool to remove the unwanted portions of overlapping circles, arcs and lines. 
+13. Draw a small circle of radius 6 mm at the centre and use the Circular Pattern tool to 
  create six equally spaced circles.
 
 <img width="762" height="472" alt="Screenshot 2026-12-03 103456" src="https://github.com/user-attachments/assets/8a0ea974-9d23-4f6b-880e-94c3974f21b7" />
